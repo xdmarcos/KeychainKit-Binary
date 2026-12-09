@@ -52,8 +52,10 @@ let secret = try await keychain.string(forKey: "vault",
                                        authentication: .init(prompt: "Unlock your vault"))
 ```
 
-The framework ships its symbol documentation: Option-click any KeychainKit
-symbol in Xcode for Quick Help.
+Full documentation, with articles on access control, keys and the Secure
+Enclave, certificates and concurrency:
+**<https://xdmarcos.github.io/KeychainKit-Binary/documentation/keychainkit/>**.
+In Xcode, Option-click any KeychainKit symbol for Quick Help.
 
 ## What's in a release
 
